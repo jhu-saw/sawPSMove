@@ -1,13 +1,5 @@
-#
-# (C) Copyright 2025 Johns Hopkins University (JHU), All Rights Reserved.
-#
-# --- begin cisst license - do not edit ---
-#
-# This software is provided "as is" under an open source license, with
-# no warranty.  The complete license can be found in license.txt and
-# http://www.cisst.org/cisst/license.txt.
-#
-# --- end cisst license ---
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2025 Johns Hopkins University
 
 cmake_minimum_required (VERSION 3.16)
 if (POLICY CMP0144)
@@ -78,11 +70,22 @@ target_link_libraries (ps_move
   ${catkin_LIBRARIES}
   ${cisst_LIBRARIES})
 
+install (FILES ../LICENSE
+  DESTINATION share/${PROJECT_NAME})
 install (TARGETS ps_move
   LIBRARY DESTINATION lib/${PROJECT_NAME}
   RUNTIME DESTINATION lib/${PROJECT_NAME}
   LIBRARY DESTINATION lib
   INCLUDES DESTINATION include)
+
+install (DIRECTORY ../share/
+  DESTINATION share/${PROJECT_NAME}
+  PATTERN "launch" EXCLUDE
+  PATTERN "*.launch.py" EXCLUDE
+  PATTERN "*.pyc" EXCLUDE)
+
+install (DIRECTORY launch/
+  DESTINATION share/${PROJECT_NAME}/launch)
 
 if (ROS_VERSION EQUAL 2)
   ament_target_dependencies (

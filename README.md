@@ -8,8 +8,12 @@ as:
 * Example application with Qt based GUI
 * ROS node (also with Qt based GUI)
 
+# License
+
+sawPSMove is licensed under the [MIT License](LICENSE).
+PSMoveAPI is distributed under its own license.
+
 # Links
- * License: http://github.com/jhu-cisst/cisst/blob/master/license.txt
  * JHU-LCSR software: http://jhu-lcsr.github.io/software/
 
 # Dependencies
