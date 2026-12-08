@@ -3,7 +3,7 @@
   <name>ps_move</name>
   <version>0.1.0</version>
   <description>ROS wrapper for sawPSMove (dual ROS1/ROS2, CRTK bridge + optional Qt UI)</description>
-  <maintainer email="anton@example.org">Anton Deguet</maintainer>
+  <maintainer email="anton.deguet@jhu.edu">Anton Deguet</maintainer>
   <license>MIT</license>
   <url>https://github.com/jhu-saw/sawPSMove</url>
 
